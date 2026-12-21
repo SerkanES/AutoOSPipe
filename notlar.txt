@@ -1,0 +1,3 @@
+🚗 AutoOSPipe 1.9
+🖼️ 8 yeni hazır arka plan: Ayarlar > Arka plan > "Yerleşik Arkaplan Seç.." ile önizlemelerden birine dokunun.
+🔄 Bu sürüm uygulamanın içinden güncellenen ilk sürümdür.
