@@ -1,0 +1,4 @@
+🚗 AutoOSPipe 1.8
+🔄 Güncellemeler artık uygulamanın içinden gelir: yeni sürüm çıkınca haber verilir, "Şimdi güncelle"ye dokunmanız yeterli.
+⚙️ İstediğiniz zaman Ayarlar bölümünden de güncelleme kontrolü yapabilirsiniz.
+▶️ YouTubePipe motoru PipePipe 5.7.1.
