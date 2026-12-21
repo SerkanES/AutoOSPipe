@@ -1,0 +1,17 @@
+name: Release
+on:
+  push:
+    branches: [ yayin ]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(tr -d '[:space:]' < surum.txt)
+          gh release create "v$V" AutoOSPipe_Setup.apk AutoOSPipe_Player.apk \
+            --target "$GITHUB_SHA" --title "AutoOSPipe $V" --notes-file notlar.txt --latest
